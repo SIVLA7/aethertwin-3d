@@ -1,9 +1,5 @@
 # AETHER // TWIN OS — Spatial 3D Digital Twin & AI Facility Copilot
 
-[![Live Demo](https://shields.io)](https://github.io)
-[![React 19](https://shields.io)](https://react.dev)
-[![Three.js](https://shields.io)](https://threejs.org)
-[![TypeScript](https://shields.io)](https://typescriptlang.org)
 
 An interactive WebGL 3D digital twin and autonomous building operations HUD designed with a **Tesla Energy** & **Apple visionOS** spatial aesthetic. Bridges real-time BIM telemetry, multi-mode X-Ray rendering, and AI incident response playbooks with automated Markdown audit logs.
 
