@@ -1,32 +1,55 @@
-# React + TypeScript + Vite
+# AETHER // TWIN OS — Spatial 3D Digital Twin & AI Facility Copilot
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+[![Live Demo](https://shields.io)](https://github.io)
+[![React 19](https://shields.io)](https://react.dev)
+[![Three.js](https://shields.io)](https://threejs.org)
+[![TypeScript](https://shields.io)](https://typescriptlang.org)
 
-Currently, two official plugins are available:
+An interactive WebGL 3D digital twin and autonomous building operations HUD designed with a **Tesla Energy** & **Apple visionOS** spatial aesthetic. Bridges real-time BIM telemetry, multi-mode X-Ray rendering, and AI incident response playbooks with automated Markdown audit logs.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Live Interactive Demo:** [https://sivla7.github.io/aethertwin-3d/](https://github.io)  
+👤 **Portfolio:** [https://vladsivenkov.com/projects.html](vladsivenkov.com)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features & Spatial Architecture
 
-## Expanding the Oxlint configuration
+* **Multi-Mode Spatial Render Dock:**
+  * **CAD Glass** — Physically grounded architectural visualization with ACES Filmic tone mapping, soft contact shadows, and selective post-processing (`Bloom`, `Vignette`).
+  * **Thermal X-Ray** — Selective facade glazing transparency (`Translucent_Glass_Blue`) revealing interior thermal zone volumes across building levels without Z-fighting artifacts.
+  * **Energy Bus** — Microgrid topology view highlighting vertical energy conduits and load distribution between rooftop solar generation and server infrastructure.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+* **Tesla-Style Vertical Conduits & LiDAR Scan Pulse:**
+  * Animated vertical busbars with photon telemetry pulses that dynamically accelerate and shift to alert states during incidents.
+  * Rectangular perimeter LiDAR scan frame and ground radar wave triggered on node focus or mode switches.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+* **Interactive Floor Zones & 3D HUD Callouts:**
+  * Direct 3D floor selection with smooth damped camera transitions (`CameraRig`), orbital `Auto-Tour` mode, and floating screen-space telemetry badges.
+
+* **AI Facility Copilot & Chaos Simulation:**
+  * Simulates critical facility scenarios (*Server Overheat*, *Water Riser Breach*, *Peak Grid Outage*) with real-time dynamic lighting, live SVG telemetry wave, interpolated numeric counters, and one-click `.md` audit log export.
+
+* **Native-Style Mobile Bottom Sheet (`100dvh`):**
+  * Responsive mobile field mode featuring a collapsible visionOS-inspired bottom sheet and automatic portrait camera framing so the 3D building stays unobstructed.
+
+---
+
+## Tech Stack
+
+* **Core:** React 19, TypeScript, Vite 8
+* **3D & Post-Processing:** Three.js, React Three Fiber (`@react-three/fiber`), `@react-three/drei`, `@react-three/postprocessing`
+* **Styling & UI:** Tailwind CSS v4 (Spatial Glassmorphism), Lucide React
+
+---
+
+## Local Development
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Author
+
+**Vladislav Sivenkov** — IT Project & Product Manager | Design Lead  
+Website: [vladsivenkov.com](https://vladsivenkov.com/projects.html) • GitHub: [@SIVLA7](https://github.com/SIVLA7)
