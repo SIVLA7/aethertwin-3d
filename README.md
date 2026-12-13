@@ -6,7 +6,10 @@ An interactive WebGL 3D digital twin and autonomous building operations HUD desi
 🔗 **Live Interactive Demo:** [https://sivla7.github.io/aethertwin-3d/](https://github.io)  
 👤 **Portfolio:** [https://vladsivenkov.com/projects.html](vladsivenkov.com)
 
----
+
+https://github.com/user-attachments/assets/785867ce-a07e-4d92-b5b8-fed3473ddf3a
+
+
 
 ## Key Features & Spatial Architecture
 
